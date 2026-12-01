@@ -11,6 +11,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - move /gpg slash page to /keys and add SSH key (#392)
 
+## [1.37.10] - 2026-12-01
+
+### Changed
+
+- **deps**: bump cross-spawn from 7.0.6 to 7.1.2 (#457)
+- **deps**: bump dependencies
+- **deps**: update npm dev dependencies (#443)
+
+### Fixed
+
+- **deps**: update dependency @lucide/astro to ^1.84.0 (#439)
+
 ## [1.37.9] - 2026-11-28
 
 ### Changed
@@ -620,7 +632,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Completely revamped tech and style, replaced Hugo with Astro
 - Thanks to <https://github.com/RATIU5/zaggonaut> for the free Astro theme
 
-[unreleased]: https://github.com/shaftoe/personal-website/compare/v1.37.9...HEAD
+[unreleased]: https://github.com/shaftoe/personal-website/compare/v1.37.10...HEAD
+[1.37.10]: https://github.com/shaftoe/personal-website/compare/v1.37.9...v1.37.10
 [1.37.9]: https://github.com/shaftoe/personal-website/compare/v1.37.8...v1.37.9
 [1.37.8]: https://github.com/shaftoe/personal-website/compare/v1.37.7...v1.37.8
 [1.37.7]: https://github.com/shaftoe/personal-website/compare/v1.37.6...v1.37.7
