@@ -55,9 +55,9 @@ export const siteConfig = {
     path: "/expense" as const,
     localStorageKey: "expenses-password" as const,
     locale: "it-IT" as const,
-    defaultCurrency: "VND" as const,
+    defaultCurrency: "PHP" as const,
     currencies: {
-      VND: "🇻🇳",
+      PHP: "🇵🇭",
       THB: "🇹🇭",
       USD: "🇺🇸",
       EUR: "🇪🇺",
