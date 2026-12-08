@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - move /gpg slash page to /keys and add SSH key (#392)
 
+## [1.38.0] - 2026-12-08
+
+### Added
+
+- new blog posts flow
+
 ## [1.37.10] - 2026-12-01
 
 ### Changed
@@ -632,7 +638,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Completely revamped tech and style, replaced Hugo with Astro
 - Thanks to <https://github.com/RATIU5/zaggonaut> for the free Astro theme
 
-[unreleased]: https://github.com/shaftoe/personal-website/compare/v1.37.10...HEAD
+[unreleased]: https://github.com/shaftoe/personal-website/compare/v1.38.0...HEAD
+[1.38.0]: https://github.com/shaftoe/personal-website/compare/v1.37.10...v1.38.0
 [1.37.10]: https://github.com/shaftoe/personal-website/compare/v1.37.9...v1.37.10
 [1.37.9]: https://github.com/shaftoe/personal-website/compare/v1.37.8...v1.37.9
 [1.37.8]: https://github.com/shaftoe/personal-website/compare/v1.37.7...v1.37.8
