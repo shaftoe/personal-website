@@ -18,6 +18,13 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      # Blog posts live in a dedicated public repo on the Forge; clone it
+      # into ./posts where the Astro build expects them (see
+      # scripts/clone-blog-posts.ts). Runs after `pnpm install` because the
+      # script needs tsx.
+      - name: Clone blog posts
+        run: pnpm run clone:posts
+
       - run: pnpm run validate
 
       - run: pnpm run build

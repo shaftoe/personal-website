@@ -1,3 +1,7 @@
+# blog posts (cloned at build time from forge.l3x.in/alex/blog-posts)
+/posts/
+.blog-posts/
+
 # build output
 dist/
 

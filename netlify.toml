@@ -1,6 +1,9 @@
 [build]
   publish = "dist"
-  command = "pnpm run build"
+  # Blog posts live in the dedicated public blog-posts repo
+  # (forge.l3x.in/alex/blog-posts); clone them into ./posts (see
+  # scripts/clone-blog-posts.ts), then build.
+  command = "pnpm run clone:posts && pnpm run build"
 
 [build.environment]
   NODE_VERSION = "24"

@@ -20,11 +20,10 @@
     "validate": "pnpm run lint && pnpm run format && pnpm run check",
     "build:tracker": "sed \"s|__COLLECT_API_HOST__|https://cloud.umami.is|g; s|__COLLECT_API_ENDPOINT__|/api/send|g\" umami/src/tracker/index.js > public/scripts/umami.js",
     "blog-posts": "tsx scripts/blog-posts.ts",
+    "clone:posts": "tsx scripts/clone-blog-posts.ts",
     "bluesky": "tsx scripts/bluesky.ts",
     "changelog": "tsx scripts/changelog.ts",
     "postroll": "tsx scripts/postroll.ts",
-    "standard:publication": "tsx scripts/standard-publication.ts",
-    "standard:documents": "tsx scripts/standard-documents.ts",
     "profile-image": "tsx scripts/profile-image.ts",
     "release": "semantic-release"
   },

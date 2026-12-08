@@ -6,12 +6,15 @@ on:
       netlify-build-hook:
         required: true
 
+# Trigger-only workflow: Netlify performs the actual build (see netlify.toml).
+# Nothing here needs a checkout or posts — this just pings the Netlify build
+# hook. Content-driven builds are triggered by the blog-posts repo's Forgejo
+# workflow after a successful PDS sync; the cron scheduled-deploy.yml keeps
+# the site fresh with new microblog content pulled from the PDS at build time.
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-
       - name: Trigger Netlify Build
         id: netlify
         shell: bash

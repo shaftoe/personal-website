@@ -10,15 +10,15 @@ import { getPublicationUri } from "../../lib/standard"
  * publication AT URI as plain text (this mirrors how standard.site itself
  * serves the endpoint).
  *
- * The URI is read from the committed `standard.json` sidecar, populated by the
- * `standard:publication` CLI script — so no PDS access or credentials are
- * required at build time. Before adoption the endpoint responds `404`.
+ * The URI is read from the committed `standard.json` sidecar, maintained by
+ * the PDS sync in the blog-posts repository — so no PDS access or credentials
+ * are required at build time. Before adoption the endpoint responds `404`.
  */
 export const GET: APIRoute = async () => {
   const uri = getPublicationUri()
   if (!uri) {
     return new Response(
-      "Standard.site publication not configured. Run `bun run standard:publication`.\n",
+      "Standard.site publication not configured. Sidecar not populated by the blog-posts PDS sync.\n",
       {
         status: 404,
         headers: { "Content-Type": "text/plain; charset=utf-8" },

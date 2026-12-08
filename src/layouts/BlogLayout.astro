@@ -18,8 +18,9 @@ const timestamp = toInstant(frontmatter.timestamp)
 const articleDate = processArticleDate(timestamp)
 
 // Standard.site document AT URI for this article (from the committed
-// sidecar). Present only after `bun run standard:documents` has been run;
-// renders a discoverability <link> in the page head when available.
+// sidecar, maintained by the blog-posts repo's PDS sync). Present only for
+// articles already synced; renders a discoverability <link> in the page head
+// when available.
 const standardDocumentUri = frontmatter.slug
   ? getDocumentUri(frontmatter.slug)
   : null
