@@ -40,7 +40,7 @@ Mermaid fenced code blocks in articles (e.g. the network diagram in [I like my c
 
 Versioning and deploys are fully automated. Every push to master triggers a [release workflow](https://github.com/shaftoe/personal-website/actions/workflows/release.yml) powered by [semantic-release](https://semantic-release.gitbook.io), which analyzes [conventional commit](https://www.conventionalcommits.org/) messages, bumps `package.json` version, updates `CHANGELOG.md`, and publishes a GitHub Release.
 
-When a new version tag is created, a [deploy workflow](https://github.com/shaftoe/personal-website/actions/workflows/deploy.yml) triggers a [Netlify](https://www.netlify.com) build that runs `pnpm run build` and publishes the resulting `dist/` directory to their CDN. The same workflow also runs on a schedule every four hours to keep the homepage's Bluesky posts and blog content up to date without manual intervention.
+Hosting is [Netlify](https://www.netlify.com): every push to master triggers a Netlify build that clones the blog posts (see the [Standard.site Publishing](#standard.site-publishing-at-protocol-lexicons) section), runs `pnpm run build` and publishes the resulting `dist/` directory to their CDN. On top of push-driven deploys, a [scheduled workflow](https://github.com/shaftoe/personal-website/actions/workflows/scheduled-deploy.yml) pings the Netlify build hook every hour between 09:00 and 22:00 UTC, so the homepage's Bluesky microblog content — pulled from the PDS at build time — stays fresh without manual intervention; content-driven deploys are additionally triggered by the blog-posts repository's Forgejo workflow after a successful PDS sync.
 
 ## Analytics
 

@@ -21,6 +21,7 @@
     "build:tracker": "sed \"s|__COLLECT_API_HOST__|https://cloud.umami.is|g; s|__COLLECT_API_ENDPOINT__|/api/send|g\" umami/src/tracker/index.js > public/scripts/umami.js",
     "blog-posts": "tsx scripts/blog-posts.ts",
     "clone:posts": "tsx scripts/clone-blog-posts.ts",
+    "netlify:deploy": "tsx scripts/trigger-netlify-deploy.ts",
     "bluesky": "tsx scripts/bluesky.ts",
     "changelog": "tsx scripts/changelog.ts",
     "postroll": "tsx scripts/postroll.ts",

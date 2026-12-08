@@ -11,6 +11,19 @@ jobs:
 
   deploy:
     needs: test
-    uses: ./.github/workflows/deploy.yml
-    secrets:
-      netlify-build-hook: ${{ secrets.NETLIFY_BUILD_HOOK }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - uses: pnpm/action-setup@v6
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Trigger Netlify Build
+        run: pnpm run netlify:deploy
+        env:
+          NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}

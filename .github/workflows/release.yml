@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 26
 
@@ -33,9 +33,3 @@ jobs:
         run: pnpm exec semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  deploy:
-    needs: release
-    uses: ./.github/workflows/deploy.yml
-    secrets:
-      netlify-build-hook: ${{ secrets.NETLIFY_BUILD_HOOK }}
