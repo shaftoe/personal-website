@@ -41,7 +41,7 @@
     "marked": "^18.3.0",
     "svelte": "^5.59.2",
     "tailwindcss": "^4.3.5",
-    "temporal-polyfill": "^1.0.8"
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
     "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.3",
