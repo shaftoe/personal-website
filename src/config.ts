@@ -143,6 +143,10 @@ export const siteConfig = {
       url: "https://github.com/shaftoe",
       rel: "me",
     },
+    Tangled: {
+      url: "https://tangled.org/l3x.in",
+      rel: "me",
+    },
     NPM: {
       url: "https://www.npmjs.com/~alexanderfortin",
       packages: "https://www.npmjs.com/~alexanderfortin?activeTab=packages",
