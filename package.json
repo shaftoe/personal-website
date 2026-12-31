@@ -39,7 +39,7 @@
     "astro": "^7.5.4",
     "github-slugger": "^2.0.0",
     "marked": "^18.4.5",
-    "svelte": "^5.63.0",
+    "svelte": "^5.64.0",
     "tailwindcss": "^4.3.5",
     "temporal-polyfill": "^1.0.9"
   },
