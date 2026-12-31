@@ -44,7 +44,7 @@
     "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
-    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.6",
+    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.7",
     "@astrojs/check": "0.9.12",
     "@astrojs/ts-plugin": "^1.11.1",
     "@biomejs/biome": "^2.6.12",
